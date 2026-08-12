@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+    body{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: white ;
+        text-decoration-color: rgb(37, 30, 30) ;
+    }
+    header{
+        padding: 20px;
+        background-color: rgb(39, 39, 37) ;
+        
+
+    }
+    header nav a{
+        text-decoration:  ;
+        justify-content: space-between;
+        color: orange;
+    
+    }
+    Main h2{
+        font-size: 35px;
+        text-align: center;
+        color: aqua;
+
+
+    }
+    Main #about{
+        padding: 45px;
+        margin:  0;
+        background-color: black;
+        color: blue;
+    }
+    Main #about p{
+
+        font-size: 20px;
+    }
+     Main #goals{
+        padding-left: 20px;
+         font-size: 20px;
+        margin:  0;
+        background-color:rgb(20, 22, 21);
+        color: blue;
+     }
+    Main #findme {
+        background-color: rgb(18, 20, 20);
+        justify-content: space-between;
+        font-size: 25px;
+        color: blue;
+
+
+    }
+       Main #contact{
+          background-color: rgb(24, 26, 26);
+          
+          color: rgb(78, 78, 207);
+          padding: 40px;
+
+        }
+        main #content form{
+              display: block;
+
+        }
+         footer{
+            background-color: black;
+            padding: 40px;
+            color: yellow;
+         }

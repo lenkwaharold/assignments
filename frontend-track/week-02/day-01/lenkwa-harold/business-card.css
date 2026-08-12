@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 2px;
+}
+.business-card{
+    width:400px ;
+    padding: 10px;
+    margin: 10px;
+    border: 20px;
+    background-color: rgb(234, 178, 225);
+    
+}
+.business-card_name{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.business-card_title{
+    font-size: 25px;
+    color: gray;
+}
+.business-card_company{
+    font-size: 25px;
+    font-style: italic;
+}
+.business-card_contact{
+     color: brown;
+}
